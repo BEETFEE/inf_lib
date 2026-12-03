@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="notices"></div>
+
+    <div id="textui" hidden></div>
+
+    <div id="progress" hidden>
+        <div id="p-label"></div>
+        <div id="p-track"><div id="p-fill"></div></div>
+        <div id="p-hint" hidden>Press X to cancel</div>
+    </div>
+
+    <div id="overlay" hidden>
+        <section id="input-card" class="card" role="dialog" aria-modal="true" aria-labelledby="input-heading" hidden>
+            <div class="card-head" id="input-heading"></div>
+            <div class="card-body" id="input-fields"></div>
+            <div class="card-foot">
+                <button type="button" class="btn secondary" id="input-cancel">Cancel</button>
+                <button type="button" class="btn primary" id="input-confirm">Confirm</button>
+            </div>
+        </section>
+
+        <section id="alert-card" class="card" role="alertdialog" aria-modal="true" aria-labelledby="alert-header" hidden>
+            <div class="card-head" id="alert-header"></div>
+            <div class="card-body" id="alert-content"></div>
+            <div class="card-foot">
+                <button type="button" class="btn secondary" id="alert-cancel">Cancel</button>
+                <button type="button" class="btn primary" id="alert-confirm">Confirm</button>
+            </div>
+        </section>
+    </div>
+
+    <nav id="context" aria-label="Menu" hidden>
+        <div class="ctx-head">
+            <button type="button" id="ctx-back" class="ctx-icon" hidden>Back</button>
+            <span id="ctx-title"></span>
+            <button type="button" id="ctx-close" class="ctx-icon">Close</button>
+        </div>
+        <div id="ctx-list"></div>
+    </nav>
+
+    <script src="script.js"></script>
+</body>
+</html>

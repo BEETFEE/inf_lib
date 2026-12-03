@@ -1,0 +1,17 @@
+/* inf shared theme: copy this file into every NUI resource */
+:root {
+    --grey-950: #141517;
+    --grey-900: #1b1d20;
+    --grey-800: #25282c;
+    --grey-700: #34383e;
+    --grey-500: #6c717a;
+    --grey-300: #b3b7be;
+    --grey-100: #e9eaed;
+
+    --yellow: #f2c230;
+    --yellow-deep: #c99a0a;
+    --on-yellow: #1a1608;
+
+    --font: "Bahnschrift", "Segoe UI", system-ui, sans-serif;
+    --radius: 3px;
+}
